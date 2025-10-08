@@ -1,0 +1,17 @@
+C:\Users\Aluno\avaliacao\bin\Debug\net9.0-windows\prova-eletiva.exe
+C:\Users\Aluno\avaliacao\bin\Debug\net9.0-windows\prova-eletiva.deps.json
+C:\Users\Aluno\avaliacao\bin\Debug\net9.0-windows\prova-eletiva.runtimeconfig.json
+C:\Users\Aluno\avaliacao\bin\Debug\net9.0-windows\prova-eletiva.dll
+C:\Users\Aluno\avaliacao\bin\Debug\net9.0-windows\prova-eletiva.pdb
+C:\Users\Aluno\avaliacao\obj\Debug\net9.0-windows\prova_eletiva.Form1.resources
+C:\Users\Aluno\avaliacao\obj\Debug\net9.0-windows\prova-eletiva.csproj.GenerateResource.cache
+C:\Users\Aluno\avaliacao\obj\Debug\net9.0-windows\prova-eletiva.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Aluno\avaliacao\obj\Debug\net9.0-windows\prova-eletiva.AssemblyInfoInputs.cache
+C:\Users\Aluno\avaliacao\obj\Debug\net9.0-windows\prova-eletiva.AssemblyInfo.cs
+C:\Users\Aluno\avaliacao\obj\Debug\net9.0-windows\prova-eletiva.csproj.CoreCompileInputs.cache
+C:\Users\Aluno\avaliacao\obj\Debug\net9.0-windows\prova-eletiva.sourcelink.json
+C:\Users\Aluno\avaliacao\obj\Debug\net9.0-windows\prova-eletiva.dll
+C:\Users\Aluno\avaliacao\obj\Debug\net9.0-windows\refint\prova-eletiva.dll
+C:\Users\Aluno\avaliacao\obj\Debug\net9.0-windows\prova-eletiva.pdb
+C:\Users\Aluno\avaliacao\obj\Debug\net9.0-windows\prova-eletiva.genruntimeconfig.cache
+C:\Users\Aluno\avaliacao\obj\Debug\net9.0-windows\ref\prova-eletiva.dll
